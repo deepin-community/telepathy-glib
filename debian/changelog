@@ -1,3 +1,13 @@
+telepathy-glib (0.24.2-1deepin2) unstable; urgency=medium
+
+  * Complete the time_t transition revert by depending the GIR package
+    on libtelepathy-glib0 instead of the unavailable libtelepathy-
+    glib0t64.
+  * Correct the symbols package name so dh_girepository no longer
+    generates a dependency on libtelepathy-glib0t64.
+
+ -- lichenggang <lichenggang@uniontech.com>  Mon, 07 Dec 2026 21:55:27 +0800
+
 telepathy-glib (0.24.2-1deepin1) unstable; urgency=medium
 
   * revert 64-bit time_t transition patch.
